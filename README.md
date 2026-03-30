@@ -2,7 +2,7 @@
 # Latihan Teori Graf dengan NetworkX
 
 | Nama | NRP |
-|------|-----|
+|Rasya Gonawi | 5054251032 |
 |      |     |
 
 ## Cara Menjalankan Project
